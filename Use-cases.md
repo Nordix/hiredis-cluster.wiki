@@ -21,7 +21,7 @@ MSET key1 val key2 val`
 
 ## Send a command to all slave nodes (needed?)
 
-## Send a command without key
+## Send a command without key to a single node
 
 Examples:
 ```
