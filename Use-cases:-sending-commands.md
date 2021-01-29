@@ -10,11 +10,13 @@ EVAL script numkeys key [key ...] arg [arg ...]
 
 ## Send a multi key command
 Command that contain multiple keys that might be handled by a multiple nodes.
+The responses from nodes could be different.
 
 Examples:
 ```
 MSET key value [key value ...]
 DEL key [key ...]
+EXISTS key [key ...]
 ```
 
 Command that contain multiple keys but should _not_ be handled by a multiple nodes.
