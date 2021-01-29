@@ -27,10 +27,6 @@ Examples:
 SCRIPT LOAD
 ```
 
-## Send a command to all master nodes (needed?)
-
-## Send a command to all slave nodes (needed?)
-
 ## Send a command without key to a single node
 
 Examples:
@@ -38,4 +34,9 @@ Examples:
 MULTI
 EXEC
 ```
+
+## Send a command to all master nodes (needed?)
+
+## Send a command to all slave nodes (needed?)
+
 
