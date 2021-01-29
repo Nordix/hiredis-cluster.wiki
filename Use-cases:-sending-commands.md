@@ -29,11 +29,13 @@ SCRIPT LOAD
 
 ## Send a command without key to a specific single node
 
+[Optimistic locking](https://redis.io/topics/transactions#optimistic-locking-using-check-and-set)
+
 Examples:
 ```
+SCAN cursor [MATCH pattern] [COUNT count] [TYPE type]
 MULTI
 EXEC
-SCAN
 ```
 ## Send a command without key to any single node
 
