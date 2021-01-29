@@ -55,6 +55,6 @@ SUBSCRIBE channel [channel ...]   (?, or all, or any, or given)
 
 ## Send a command to all master nodes (needed?)
 
-## Send a command to all slave nodes (needed?)
+## Send a command to all replica nodes (needed?)
 
 
