@@ -14,6 +14,7 @@ Command that contain multiple keys that might be handled by a multiple nodes.
 Examples:
 ```
 MSET key value [key value ...]
+DEL key [key ...]
 ```
 
 Command that contain multiple keys but should _not_ be handled by a multiple nodes.
