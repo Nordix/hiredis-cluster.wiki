@@ -9,13 +9,14 @@ EVAL script numkeys key [key ...] arg [arg ...]
 ```
 
 ## Send a multi key command
-### Command that contain multiple keys that might be handled by a multiple nodes.
+Command that contain multiple keys that might be handled by a multiple nodes.
 
 Examples:
 ```
 MSET key value [key value ...]
 ```
-### Command that contain multiple keys but should _not_ be handled by a multiple nodes.
+
+Command that contain multiple keys but should _not_ be handled by a multiple nodes.
 
 Examples:
 ```
