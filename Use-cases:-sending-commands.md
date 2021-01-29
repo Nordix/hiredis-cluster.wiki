@@ -40,7 +40,7 @@ SCAN
 Examples:
 ```
 PUBLISH
-SUBSCRIBE
+SUBSCRIBE (? or maybe a known node..)
 ```
 
 ## Send a command to all master nodes (needed?)
