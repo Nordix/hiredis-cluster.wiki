@@ -25,6 +25,7 @@ MSET key1 val key2 val`
 
 Examples:
 ```
-MUTLI
+MULTI
+EXEC
 ```
 
