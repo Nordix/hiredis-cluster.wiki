@@ -27,13 +27,20 @@ Examples:
 SCRIPT LOAD
 ```
 
-## Send a command without key to a single node
+## Send a command without key to a specific single node
 
 Examples:
 ```
 MULTI
 EXEC
 SCAN
+```
+## Send a command without key to any single node
+
+Examples:
+```
+PUBLISH
+SUBSCRIBE
 ```
 
 ## Send a command to all master nodes (needed?)
