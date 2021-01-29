@@ -17,6 +17,11 @@ MSET key1 val key2 val`
 
 ## Send a command to all nodes
 
+Examples:
+```
+SCRIPT LOAD
+```
+
 ## Send a command to all master nodes (needed?)
 
 ## Send a command to all slave nodes (needed?)
