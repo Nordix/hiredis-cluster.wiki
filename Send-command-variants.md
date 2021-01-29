@@ -1,12 +1,12 @@
 
 ### Sync
-redisClusterCommand(ctx, str)
-redisClusterGetReply(ctx, reply);
+- redisClusterCommand(ctx, str)
+- redisClusterGetReply(ctx, reply);
 
 ### Pipeline:
-redisClusterAppendCommand(ctx, str)
-redisClusterGetReply(ctx, reply);
+- redisClusterAppendCommand(ctx, str)
+- redisClusterGetReply(ctx, reply);
 
 ### Async:
-redisClusterAsyncCommand(ctx, reply_fn, privdata, str)
-call to reply_fn(ctx, reply, privdata)
+- redisClusterAsyncCommand(ctx, reply_fn, privdata, str)
+- call to reply_fn(ctx, reply, privdata)
