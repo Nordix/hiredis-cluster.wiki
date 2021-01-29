@@ -2,8 +2,10 @@
 A command that should be handled by a single node, owning the slot that represent the key.
 
 Examples:
-`SET key val
-GET key`
+```
+SET key val
+GET key
+```
 
 ## Send a multi key command
 A command that contain multiple keys that might be handled by a multiple nodes.
