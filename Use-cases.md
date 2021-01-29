@@ -11,7 +11,9 @@ GET key
 A command that contain multiple keys that might be handled by a multiple nodes.
 
 Examples:
-`MSET key1 val key2 val`
+```
+MSET key1 val key2 val`
+```
 
 ## Send a command to all nodes
 
@@ -19,4 +21,10 @@ Examples:
 
 ## Send a command to all slave nodes (needed?)
 
+## Send a command without key
+
+Examples:
+```
+MUTLI
+```
 
