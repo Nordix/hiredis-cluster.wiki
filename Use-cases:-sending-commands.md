@@ -33,6 +33,7 @@ Examples:
 ```
 MULTI
 EXEC
+SCAN
 ```
 
 ## Send a command to all master nodes (needed?)
