@@ -5,6 +5,7 @@ Examples:
 ```
 SET key val
 GET key
+EVAL script numkeys key [key ...] arg [arg ...]
 ```
 
 ## Send a multi key command
@@ -13,6 +14,10 @@ A command that contain multiple keys that might be handled by a multiple nodes.
 Examples:
 ```
 MSET key1 val key2 val`
+```
+Multi-key, but not handled in a Cluster setup:
+```
+EVAL script numkeys key [key ...] arg [arg ...]
 ```
 
 ## Send a command to all nodes
