@@ -9,22 +9,25 @@ EVAL script numkeys key [key ...] arg [arg ...]
 ```
 
 ## Send a multi key command
-A command that contain multiple keys that might be handled by a multiple nodes.
+### Command that contain multiple keys that might be handled by a multiple nodes.
 
 Examples:
 ```
-MSET key1 val key2 val`
+MSET key value [key value ...]
 ```
-Multi-key, but not handled in a Cluster setup:
+### Command that contain multiple keys but should _not_ be handled by a multiple nodes.
+
+Examples:
 ```
 EVAL script numkeys key [key ...] arg [arg ...]
+MSETNX key value [key value ...]
 ```
 
 ## Send a command to all nodes
 
 Examples:
 ```
-SCRIPT LOAD
+SCRIPT LOAD script
 ```
 
 ## Send a command without key to a specific single node
