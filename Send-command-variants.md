@@ -1,9 +1,9 @@
 
-Sync:
-redisClusterCommand()
+## Sync
+redisClusterCommand(ctx, str)
 
-Pipeline:
-redisClusterAppendCommand()
+## Pipeline:
+redisClusterAppendCommand(ctx, str)
 
-Async:
-redisClusterAsyncCommand()
+## Async:
+redisClusterAsyncCommand(ctx, fn, privdata, str)
