@@ -29,6 +29,7 @@ MSETNX key value [key value ...]
 Examples:
 ```
 SCRIPT LOAD script
+DBSIZE
 ```
 
 ## Send a command without key to a specific single node
