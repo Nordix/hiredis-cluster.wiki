@@ -39,8 +39,8 @@ SCAN
 
 Examples:
 ```
-PUBLISH
-SUBSCRIBE (? or maybe a known node..)
+PUBLISH channel message           (?, or all, or any, or given)
+SUBSCRIBE channel [channel ...]   (?, or all, or any, or given)
 ```
 
 ## Send a command to all master nodes (needed?)
